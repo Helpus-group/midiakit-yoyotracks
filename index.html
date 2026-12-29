@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yoyotracks · Mídia Kit 2027</title>
-<meta name="description" content="Yoyotracks, projeto do DJ e produtor Guto Guerra. Afrobeats & Global Grooves. Grooves from the Global South. Based Rio / SP.">
-<meta property="og:title" content="Yoyotracks · Mídia Kit 2027">
+<title>Yoyo Tracks · Mídia Kit 2027</title>
+<meta name="description" content="Yoyo Tracks, projeto do DJ e produtor Guto Guerra. Afrobeats & Global Grooves. Grooves from the Global South. Based Rio / SP.">
+<meta property="og:title" content="Yoyo Tracks · Mídia Kit 2027">
 <meta property="og:description" content="DJ & Producer · Afrobeats & Global Grooves · Grooves from the Global South">
-<meta property="og:image" content="https://midiakit-yoyotracks.vercel.app/assets/fotos/r-f-d.jpg">
+<meta property="og:image" content="https://midiakit-yoyotracks.vercel.app/assets/fotos/n-5.jpg">
 <meta property="og:url" content="https://midiakit-yoyotracks.vercel.app/">
 <link rel="canonical" href="https://midiakit-yoyotracks.vercel.app/">
-<meta name="theme-color" content="#F4F1EC">
+<meta name="theme-color" content="#F7EDE0">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/logo/emp-letras.svg">
 <link rel="stylesheet" href="assets/cx/grain-gradient.css">
 <link rel="stylesheet" href="assets/cx/text-cylinder.css">
@@ -25,161 +25,167 @@
 
 <div class="grao" aria-hidden="true"></div>
 
-<!-- ===== ABERTURA: a bola cai como ioiô, o "yoyo" encaixa e a logo voa para a hero ===== -->
+<!-- ===== ABERTURA: o sol da logo nasce, o "yoyo" entra em foco e a logo voa para a hero ===== -->
 <div class="intro" id="intro" aria-hidden="true">
   <div class="intro-logo" id="intro-logo">
-    <span class="yo-fio"></span>
     <span class="yo-bola"></span>
     <img class="yo-letras" src="assets/logo/emp-letras.svg" alt="" width="1075" height="860">
   </div>
-  <p class="intro-titulo mono">[ Mídia Kit <b>2027</b> ]</p>
+  <p class="intro-titulo mono"><span data-t="kit">Mídia Kit</span> <b>2027</b></p>
 </div>
 
-<!-- ===== TOPO (sem logo: a logo fica na hero) ===== -->
-<header class="topo" id="topo">
-  <p class="mono topo-a">[ Mídia Kit 2027 ]</p>
-  <p class="mono topo-b">Afrobeats &amp; Global Grooves</p>
-  <p class="mono topo-c">Rio / São Paulo, BR</p>
-  <div class="topo-dir">
-    <a class="btn btn-laranja topo-booking" href="#booking">Booking <i>↘</i></a>
-    <button class="menu-btn mono" type="button" aria-expanded="false" aria-controls="menu">Menu <i>+</i></button>
-  </div>
+<!-- ===== TOPO ===== -->
+<header class="topo na-hero" id="topo">
+  <div class="idioma mono" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true" aria-label="Português">PT</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+  <a class="btn btn-laranja topo-booking" href="#booking"><span data-t="contrate">Contrate Yoyo Tracks</span> <i>↘</i></a>
+  <button class="menu-btn mono" type="button" aria-expanded="false" aria-controls="menu">Menu <i>+</i></button>
 </header>
 
 <nav class="menu" id="menu" aria-label="Seções">
-  <ol>
-    <li><a href="#bio"><span class="mono">01</span>Bio</a></li>
-    <li><a href="#dna"><span class="mono">02</span>Produtor e DJ</a></li>
-    <li><a href="#historia"><span class="mono">03</span>The Journey</a></li>
-    <li><a href="#artistas"><span class="mono">04</span>Ao lado de</a></li>
-    <li><a href="#creditos"><span class="mono">05</span>Créditos</a></li>
-    <li><a href="#numeros"><span class="mono">06</span>Números</a></li>
-    <li><a href="#ouca"><span class="mono">07</span>Ouça</a></li>
-    <li><a href="#aovivo"><span class="mono">08</span>Ao vivo</a></li>
-    <li><a href="#som"><span class="mono">09</span>Sonoridade</a></li>
-    <li><a href="#siga"><span class="mono">10</span>Redes</a></li>
-    <li><a href="#presskit"><span class="mono">11</span>Press kit</a></li>
-    <li><a href="#booking"><span class="mono">12</span>Booking</a></li>
-  </ol>
+  <ul>
+    <li><a href="#bio">Bio</a></li>
+    <li><a href="#aovivo">Dubs &amp; blends</a></li>
+    <li><a href="#som" data-t="mSom">Sonoridade</a></li>
+    <li><a href="#dna" data-t="mDna">Produtor e DJ</a></li>
+    <li><a href="#historia">Solar grooves</a></li>
+    <li><a href="#artistas" data-t="mFront">Fronteiras</a></li>
+    <li><a href="#creditos" data-t="colab">Colaborações</a></li>
+    <li><a href="#ouca" data-t="mOuca">Ouça</a></li>
+    <li><a href="#siga" data-t="mRedes">Redes</a></li>
+    <li><a href="#presskit">Press kit</a></li>
+    <li><a href="#booking">Booking</a></li>
+  </ul>
 </nav>
 
 <main>
 
-<!-- ===== HERO (ref. Swiss Brut): uma foto inteira na altura da tela + logo ===== -->
+<!-- ===== HERO (ref. Swiss Brut): foto na metade esquerda até as bordas; à direita, menu em colunas, linha do meio e logo grande embaixo ===== -->
 <section class="hero" id="hero">
-  <figure class="hero-foto" id="hero-foto">
-    <img class="hf-duo" src="assets/fotos/r-f-d.jpg" alt="Guto Guerra, o Yoyotracks, de perfil com fones no pescoço" width="1350" height="1800">
-    <img class="hf-cor" src="assets/fotos/r-f.jpg" alt="" width="1350" height="1800" aria-hidden="true">
+  <figure class="hero-foto lente" id="hero-foto">
+    <img class="hf-duo" src="assets/fotos/n-5.jpg" alt="Guto Guerra, o Yoyo Tracks, tocando ao ar livre entre folhagens" width="1350" height="1800" fetchpriority="high">
+    <img class="hf-cor" src="assets/fotos/n-5-d.jpg" alt="" width="1350" height="1800" aria-hidden="true">
     <span class="hf-anel" aria-hidden="true"></span>
-    <figcaption class="mono"><span>Fig. 01</span><span class="hf-dica">Passe o mouse</span></figcaption>
+    <figcaption class="hero-meio hero-meio-foto"><p><span data-t="kit">Mídia Kit</span><br>2027</p><p data-t="hDj">DJ e produtor<br>musical</p></figcaption>
   </figure>
   <div class="hero-txt">
-    <h1 class="hero-logo"><img id="hero-logo" src="assets/logo/emp-cor.svg" alt="Yoyotracks" width="1075" height="860"></h1>
-    <div class="hero-pe">
-      <p class="hero-lema">Grooves from<br>the Global South</p>
-      <div class="hero-botoes">
-        <a class="btn btn-tinta" href="#booking">Fazer booking <i>↘</i></a>
-        <a class="btn btn-linha" href="#ouca">Ouvir <i>↘</i></a>
-      </div>
-    </div>
+    <div class="hero-meio"><p class="so-cel"><span data-t="kit">Mídia Kit</span><br>2027</p><p>Afrobeats &amp;<br>Global Grooves</p><p class="so-desk">Grooves from<br>the Global South</p></div>
+    <h1 class="hero-logo"><img id="hero-logo" src="assets/logo/emp-cor.svg" alt="Yoyo Tracks" width="1075" height="860"></h1>
   </div>
 </section>
 
-<!-- ===== BIO (ref. hero do Mōno) ===== -->
+<!-- ===== BIO ===== -->
 <section class="bio" id="bio">
-  <span class="mira-v" aria-hidden="true"></span><span class="mira-h" aria-hidden="true"></span><span class="mira-p" aria-hidden="true"></span>
-  <p class="mono rotulo">(01) — Bio</p>
   <div class="bio-topo">
-    <figure class="bio-foto">
-      <div class="bio-ht" data-cx="halftone-pro" data-src="assets/fotos/r-u.jpg" data-alt="Guto Guerra, o Yoyotracks, com um disco de vinil diante de um muro de tijolos" data-forma="circulo" data-densidade="5" data-tamanho="1" data-contraste="1.5" data-tom="-0.45" data-papel="#F4F1EC" data-tinta="#F16325" data-brilho="0" data-lente-raio="150" data-lente-inchar="1" data-lente-empurrar="16"></div>
-      <script>if (matchMedia("(max-width: 900px)").matches) document.currentScript.previousElementSibling.dataset.densidade = "3";</script>
-      <figcaption class="mono"><span>Fig. 02 — Retícula</span><span class="bio-dica">Passe o mouse</span></figcaption>
+    <figure class="bio-foto lente" id="bio-foto">
+      <div class="bio-ht" data-cx="halftone-pro" data-src="assets/fotos/r-u.jpg" data-alt="Guto Guerra, o Yoyo Tracks, com um disco de vinil diante de um muro de tijolos" data-forma="circulo" data-densidade="3" data-tamanho="1" data-contraste="1.35" data-tom="-0.2" data-papel="#F7EDE0" data-tinta="#D9480F" data-brilho="0" data-lente="nao"></div>
+      <img class="bio-real hf-cor" src="assets/fotos/r-u.jpg" alt="" width="1350" height="1800" loading="lazy" aria-hidden="true">
+      <span class="hf-anel" aria-hidden="true"></span>
     </figure>
     <div class="bio-texto">
-      <p class="bio-lead">Yoyotracks é o projeto artístico do DJ e produtor musical brasileiro <b>Guto Guerra</b>, cuja trajetória reúne mais de <b class="lj">200 milhões de streams</b> em trabalhos com artistas nacionais e internacionais, além de experiências musicais em diferentes culturas ao redor do mundo.</p>
-      <p>Sob o lema “Grooves from the Global South”, Yoyotracks tem o Afrobeats como eixo central e conecta curadoria musical, criação autoral e performance. Sua sonoridade solar, cosmopolita e dançante combina harmonias luminosas, percussão orgânica e graves marcantes, celebrando o encontro entre pessoas e culturas através da música.</p>
+      <p class="bio-lead" data-t="bio1">Yoyo Tracks é o projeto artístico do DJ e produtor musical brasileiro <b>Guto Guerra</b>, cuja trajetória reúne mais de <b class="lj">200 milhões de streams</b> em trabalhos com artistas nacionais e internacionais, além de experiências musicais em diferentes culturas ao redor do mundo.</p>
+      <p data-t="bio2">Sob o lema “Grooves from the Global South”, Yoyo Tracks tem o Afrobeats como eixo central e conecta curadoria musical, criação autoral e performance. Sua sonoridade solar, cosmopolita e dançante combina harmonias luminosas, percussão orgânica e graves marcantes, celebrando o encontro entre pessoas e culturas através da música.</p>
       <div class="bio-botoes">
-        <button class="btn btn-tinta" type="button" data-copiar="curta">Copiar release <i aria-hidden="true">⧉</i></button>
-        <a class="btn btn-linha" href="#historia">A história completa <i aria-hidden="true">↓</i></a>
+        <button class="btn btn-tinta" type="button" data-copiar="curta"><span data-t="copiaRel">Copiar release</span> <i aria-hidden="true">⧉</i></button>
+        <a class="btn btn-linha" href="#pasta"><span data-t="histCompleta">A história completa</span> <i aria-hidden="true">↓</i></a>
       </div>
     </div>
   </div>
-  <div class="bio-nome letras" aria-label="Guto Guerra"><span class="bio-sol" aria-hidden="true"></span><span class="l1">Guto</span><span class="l2">Guerra</span></div>
 </section>
 
-<!-- ===== CONCEITO (ref. Substance: galeria infinita em camadas) ===== -->
-<section class="conceito" id="conceito" aria-label="Grooves from the Global South">
-  <div class="cc-sticky">
-    <div data-cx="grain-gradient" data-c1="#F16325" data-c2="#FFF7EF" data-c3="#F9A15A" data-c4="#FBD9BF" data-cor-fundo="#F26A2E" data-forma="0" data-ruido="0.32" data-intensidade="0.55" data-suavidade="0.7" data-velocidade="0.6"></div>
-    <p class="cc-camada mono">Camada <b class="cc-n">01</b> / 06</p>
-    <div class="cc-cena" aria-hidden="true"></div>
-    <blockquote class="cc-frase">
-      <p>Grooves <span class="vazado">from the</span><br>Global South.</p>
-      <footer class="mono">— Yoyotracks</footer>
-    </blockquote>
-    <p class="cc-pe mono">Afrobeats como eixo central.<br>Brasil, África, diásporas africanas<br>e América Latina.</p>
-    <p class="cc-pe cc-pe-d mono">DJ sets · Dub remixes<br>Live sessions</p>
+<!-- ===== DUBS & BLENDS (vídeos com som; aguardando os escolhidos pelo Guto) ===== -->
+<section class="aovivo" id="aovivo">
+  <header class="cab cab-linha">
+    <h2 class="titulo">Dubs <span class="lj">&amp; blends</span></h2>
+    <p class="mono cinza" data-t="toque">Toque para ouvir</p>
+  </header>
+  <div class="fio" aria-hidden="true"><i></i></div>
+  <div class="clipes" id="clipes">
+    <button class="clipe" type="button" aria-label="Vídeo 1" data-src="assets/video/live-1.mp4"><video src="assets/video/live-1.mp4" poster="assets/video/live-1.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-play" aria-hidden="true">▶</span></button>
+    <button class="clipe" type="button" aria-label="Vídeo 2" data-src="assets/video/live-2.mp4"><video src="assets/video/live-2.mp4" poster="assets/video/live-2.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-play" aria-hidden="true">▶</span></button>
+    <button class="clipe" type="button" aria-label="Vídeo 3" data-src="assets/video/live-3.mp4"><video src="assets/video/live-3.mp4" poster="assets/video/live-3.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-play" aria-hidden="true">▶</span></button>
+    <button class="clipe" type="button" aria-label="Vídeo 4" data-src="assets/video/live-4.mp4"><video src="assets/video/live-4.mp4" poster="assets/video/live-4.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-play" aria-hidden="true">▶</span></button>
   </div>
+  <div class="clipes-nav"><button type="button" data-clipe="-1" aria-label="Vídeo anterior">←</button><button type="button" data-clipe="1" aria-label="Próximo vídeo">→</button></div>
 </section>
 
-<!-- ===== 50 / 50 (ref. ZAC) ===== -->
+<!-- ===== SONORIDADE ===== -->
+<section class="som" id="som">
+  <div class="som-txt">
+    <h2 class="titulo" data-t="mSom">Sonoridade</h2>
+    <div class="fio" aria-hidden="true"><i></i></div>
+    <h3 class="som-sub">Grooves from the Global South</h3>
+    <p data-t="som">Com o Afrobeats no centro da seleção, Yoyo Tracks conecta sonoridades da África, do Brasil e da América Latina. Harmonias luminosas, percussões orgânicas e graves marcantes dão forma a uma experiência solar e envolvente. A diversidade de referências culturais convive com a força rítmica e a pressão sonora.</p>
+  </div>
+  <figure class="som-foto"><img src="assets/fotos/n-3.jpg" alt="Yoyo Tracks tocando ao ar livre, com a luz do sol entre as folhas" width="1350" height="1800" loading="lazy"></figure>
+</section>
+
+<!-- ===== 50 / 50 ===== -->
 <section class="dna" id="dna">
   <header class="cab">
-    <p class="mono rotulo">(02) — Produtor musical e DJ</p>
-    <h2 class="titulo">Produtor musical<br><span class="lj">e DJ.</span></h2>
+    <h2 class="titulo" data-t="dnaT">Um DJ que <span class="lj">produz e toca</span></h2>
   </header>
+  <div class="fio" aria-hidden="true"><i></i></div>
   <div class="dna-grade">
     <article class="dna-lado">
       <video src="assets/video/dna-prod.mp4" poster="assets/video/dna-prod.jpg" muted loop playsinline preload="none" data-auto></video>
       <video class="dna-cor" src="assets/video/dna-prod-cor.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
       <div class="dna-info">
         <p class="dna-num"><span class="conta" data-ate="50">0</span>%</p>
-        <h3 class="mono">Produtor musical</h3>
-        <p>Compositor, produtor e mixador com mais de 200 milhões de reproduções, e produções autorais gravadas ao vivo com músicos dentro do estúdio.</p>
+        <h3 class="mono" data-t="dnaE">Estúdio</h3>
+        <p data-t="dnaE2">Músico, produtor musical e mixador com mais de 200 milhões de plays nas plataformas de streaming.</p>
       </div>
     </article>
-    <span class="dna-bola" aria-hidden="true"></span>
     <article class="dna-lado">
       <video src="assets/video/dna-dj.mp4" poster="assets/video/dna-dj.jpg" muted loop playsinline preload="none" data-auto></video>
       <video class="dna-cor" src="assets/video/dna-dj-cor.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
       <div class="dna-info">
         <p class="dna-num"><span class="conta" data-ate="50">0</span>%</p>
-        <h3 class="mono">DJ</h3>
-        <p>Do primeiro toca-discos aos 15 anos aos decks de hoje: seleção solar, graves presentes e manipulação sonora em tempo real na linguagem dub.</p>
+        <h3 class="mono" data-t="dnaP">Pista</h3>
+        <p data-t="dnaP2">Dos primeiros toca-discos aos decks de hoje: setlist solar, graves presentes e manipulação sonora ao vivo.</p>
       </div>
     </article>
   </div>
-  <p class="mono legenda"><span>Fig. 03 — Estúdio</span><span>Passe o mouse · Fig. 04 — Pista</span></p>
 </section>
 
-<!-- ===== THE JOURNEY (ref. Featured project 03: texto embaixo, foto com máscara por cima) ===== -->
+<!-- ===== ONDE TOCA: metade da frase em cada canto e as fotos entre elas (Pexels 1117256, 30505259, 1047442; clube = foto dele) ===== -->
+<section class="locais" id="locais">
+  <p class="loc-txt loc-a" data-t="loc1">Dos <b data-l="0">sunsets</b> à <b data-l="1">pista dos clubes</b>, das <b data-l="2">festas independentes</b> aos <b data-l="3">festivais</b>,</p>
+  <div class="tiras loc-f1">
+    <figure class="tira on"><img src="assets/fotos/l-sunset.jpg" alt="Público numa festa ao ar livre no pôr do sol" loading="lazy" style="object-position:62% 50%"></figure>
+    <figure class="tira"><img src="assets/fotos/clube.jpg" alt="Yoyo Tracks tocando num clube, sob luz roxa" loading="lazy" style="object-position:48% 50%"></figure>
+  </div>
+  <div class="tiras loc-f2">
+    <figure class="tira on"><img src="assets/fotos/l-festa.jpg" alt="Pessoas dançando numa festa sob varal de luzes" loading="lazy" style="object-position:50% 50%"></figure>
+    <figure class="tira"><img src="assets/fotos/l-festival.jpg" alt="Público de festival diante do palco iluminado" loading="lazy" style="object-position:55% 60%"></figure>
+  </div>
+  <p class="loc-txt loc-b" data-t="loc2">Yoyo Tracks celebra o encontro entre pessoas e culturas através da música.</p>
+</section>
+
+<!-- ===== SOLAR GROOVES: texto grande com o sol atrás; a rolagem abre o texto, o sol cresce até tomar a tela e vira a foto ===== -->
 <section class="historia" id="historia">
-  <div class="pilula-sec">
-    <div class="pilula-sticky">
-      <p class="pilula-fundo" aria-hidden="true">The Journey</p>
-      <figure class="pilula"><img src="assets/fotos/e-3-d.jpg" alt="Guto Guerra tocando handpan no estúdio" width="1400" height="933" loading="lazy"></figure>
-      <span class="pilula-selo mono" aria-hidden="true"><b>+ de 25</b>anos de<br>carreira</span>
-      <p class="pilula-legenda">From the decks.<br>To the studio.<br><b>Back to the decks.</b></p>
+  <div class="solar-sec">
+    <div class="solar-sticky">
+      <figure class="solar-sol"><picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/fotos/n-1.jpg"><img src="assets/fotos/r-h-g.jpg" alt="Yoyo Tracks de óculos escuros e fones, entre folhagens" loading="lazy"></picture></figure>
+      <h2 class="solar-texto"><span>Solar</span> <span>grooves</span></h2>
     </div>
   </div>
 
   <div class="capitulos">
     <span class="hist-sol" aria-hidden="true"></span>
     <header class="cab cab-centro">
-      <p class="mono rotulo">(03) — The Journey · Biografia</p>
-      <h2 class="titulo">Dos decks ao estúdio. <span class="cinza">E de volta aos decks.</span></h2>
+      <h2 class="titulo" data-t="histT">Dos decks ao estúdio. <span class="mr">E de volta aos decks.</span></h2>
     </header>
 
-    <!-- pasta de arquivo (ref. Mari Dosso / Portfolder): as abas trocam o capítulo -->
+    <!-- pasta de arquivo (ref. Mari Dosso): as abas trocam o capítulo -->
     <div class="pasta" id="pasta">
-      <span class="pasta-etq mono"><i class="pasta-clipe" aria-hidden="true"></i>Arquivo · Guto Guerra</span>
-      <p class="dica-arraste mono" aria-hidden="true">Arraste as abas <i>→</i></p>
+      <span class="pasta-etq mono"><i class="pasta-clipe" aria-hidden="true"></i><span data-t="arq">Arquivo Yoyo Tracks</span></span>
+      <p class="dica-arraste mono" aria-hidden="true"><span data-t="arraste">Arraste as abas</span> <i>→</i></p>
       <div class="pasta-abas mono" role="tablist" aria-label="Capítulos da biografia">
-        <button type="button" role="tab" class="aba ativa" id="aba-1" aria-selected="true" aria-controls="cap-1">Primeiros discos</button>
-        <button type="button" role="tab" class="aba" id="aba-2" aria-selected="false" aria-controls="cap-2" tabindex="-1">Estúdio</button>
-        <button type="button" role="tab" class="aba" id="aba-3" aria-selected="false" aria-controls="cap-3" tabindex="-1">Marcas e TV</button>
+        <button type="button" role="tab" class="aba ativa" id="aba-1" aria-selected="true" aria-controls="cap-1" data-t="ab1">Primeiros discos</button>
+        <button type="button" role="tab" class="aba" id="aba-2" aria-selected="false" aria-controls="cap-2" tabindex="-1" data-t="ab2">Estúdio</button>
+        <button type="button" role="tab" class="aba" id="aba-3" aria-selected="false" aria-controls="cap-3" tabindex="-1">Music &amp; branding</button>
         <button type="button" role="tab" class="aba" id="aba-4" aria-selected="false" aria-controls="cap-4" tabindex="-1">Globe-trotter</button>
-        <button type="button" role="tab" class="aba" id="aba-5" aria-selected="false" aria-controls="cap-5" tabindex="-1">De volta</button>
+        <button type="button" role="tab" class="aba" id="aba-5" aria-selected="false" aria-controls="cap-5" tabindex="-1">2027</button>
       </div>
 
       <div class="pasta-marcas" aria-hidden="true">
@@ -191,7 +197,7 @@
           </defs>
           <g filter="url(#tinta-carimbo)">
             <circle cx="100" cy="100" r="93" fill="none" stroke="currentColor" stroke-width="3.5"/>
-            <text font-family="JetBrains Mono, monospace" font-size="14.5" font-weight="500" letter-spacing="2.6" fill="currentColor"><textPath href="#carimbo-volta">YOYOTRACKS · MÍDIA KIT 2027 · RIO / SP ·</textPath></text>
+            <text font-family="JetBrains Mono, monospace" font-size="14.5" font-weight="500" letter-spacing="2.6" fill="currentColor"><textPath href="#carimbo-volta">YOYO TRACKS · MÍDIA KIT 2027 · RIO / SP ·</textPath></text>
             <circle cx="100" cy="100" r="34" fill="currentColor"/>
           </g>
         </svg>
@@ -199,58 +205,53 @@
 
       <div class="pasta-paineis">
         <article class="pp ativo" id="cap-1" role="tabpanel" aria-labelledby="aba-1">
-          <figure class="pp-foto foto-duo"><img src="assets/fotos/o-14-d.jpg" data-cor="assets/fotos/o-14.jpg" alt="Guto Guerra jovem nos CDJs" width="693" height="1400" loading="lazy"><figcaption class="mono">(01) Arquivo · Os primeiros decks</figcaption></figure>
+          <figure class="pp-foto"><img src="assets/fotos/o-14.jpg" alt="Guto Guerra jovem nos CDJs" width="693" height="1400" loading="lazy"></figure>
           <div class="pp-col">
-            <p class="pp-n mono">Capítulo 01 / 05</p>
-            <h3 class="pp-titulo">Os primeiros discos</h3>
-            <div class="cap-txt">        <p>Guto pôs a mão pela primeira vez num toca-discos de DJ (um semiprofissional belt-drive da Gemini) com 15 anos de idade e foi amor à primeira vista.</p>
-        <p>A partir daí, revezando 12", MiniDiscs e CDJ-100s, começou a discotecar em pequenas festas e eventos privados. Aos vinte e poucos anos, Guto, que também era músico, já explorava as possibilidades de combinar o DJing com performances ao vivo de músicos profissionais e chegou a tocar no <b>Bora Bora Music Tour</b>, ao lado do DJ Gee Moore, criador do lendário beach club de Ibiza.</p></div>
+            <h3 class="pp-titulo" data-t="cap1t">Os primeiros discos</h3>
+            <div class="cap-txt" data-t="cap1">        <p>Guto pôs a mão pela primeira vez num toca-discos de DJ (um semiprofissional belt-drive da Gemini) com 15 anos de idade e foi amor à primeira vista.</p>
+        <p>A partir daí, revezando 12", MiniDiscs e CDJ-100s, começou a discotecar em pequenas festas e eventos privados. Aos vinte e poucos anos, Guto, que também era músico, já explorava as possibilidades de combinar o DJing com performances ao vivo de músicos profissionais e chegou a tocar no <b>Bora Bora Music Tour</b>, ao lado do <b>DJ Gee Moore</b>, criador do lendário beach club de Ibiza.</p></div>
           </div>
         </article>
 
         <article class="pp" id="cap-2" role="tabpanel" aria-labelledby="aba-2" inert>
           <figure class="pp-foto pp-folha">
-            <span class="foto-duo"><img src="assets/fotos/e-1-d.jpg" data-cor="assets/fotos/e-1.jpg" alt="Guto Guerra tocando contrabaixo no estúdio" width="1400" height="933" loading="lazy"></span>
-            <span class="foto-duo"><img src="assets/fotos/e-5-d.jpg" data-cor="assets/fotos/e-5.jpg" alt="Guto Guerra ao piano com uma cantora no estúdio" width="1400" height="787" loading="lazy"></span>
-            <span class="foto-duo"><img src="assets/fotos/e-6-d.jpg" data-cor="assets/fotos/e-6.jpg" alt="Guto Guerra tocando ukulele no estúdio" width="1400" height="788" loading="lazy"></span>
-            <span class="foto-duo"><img src="assets/fotos/e-4-d.jpg" data-cor="assets/fotos/e-4.jpg" alt="Guto Guerra no estúdio" width="1400" height="933" loading="lazy"></span>
-            <figcaption class="mono">(02) Estúdio · Folha de contato</figcaption>
+            <span><img src="assets/fotos/e-1.jpg" alt="Guto Guerra tocando contrabaixo no estúdio" width="1400" height="933" loading="lazy"></span>
+            <span><img src="assets/fotos/e-5.jpg" alt="Guto Guerra ao piano com uma cantora no estúdio" width="1400" height="787" loading="lazy"></span>
+            <span><img src="assets/fotos/e-6.jpg" alt="Guto Guerra tocando ukulele no estúdio" width="1400" height="788" loading="lazy"></span>
+            <span><img src="assets/fotos/e-4.jpg" alt="Guto Guerra no estúdio" width="1400" height="933" loading="lazy"></span>
+            
           </figure>
           <div class="pp-col">
-            <p class="pp-n mono">Capítulo 02 / 05</p>
-            <h3 class="pp-titulo">Dentro do estúdio</h3>
-            <div class="cap-txt">        <p>Foi então que a curiosidade de entender como eram feitas as músicas que tocava acabou levando Guto para dentro do estúdio. Começava ali uma nova etapa de sua carreira, dedicada à composição e à produção musical.</p>
-        <p>Com mais de <b>200 milhões de reproduções</b> nas plataformas de streaming em trabalhos como compositor, produtor e mixador, Guto acumulou créditos em projetos com artistas nacionais e internacionais como Steve Aoki, Cat Dealers, Felguk, JØRD, KVSH, Bian, Devochka, Sandro Silva, Choice, Camila Zasoul, Azzy e Valesca Popozuda, transitando entre a música eletrônica, o pop, o rap e diferentes vertentes da música brasileira e latino-americana.</p></div>
+            <h3 class="pp-titulo" data-t="cap2t">Dentro do estúdio</h3>
+            <div class="cap-txt" data-t="cap2">        <p>Foi então que a curiosidade de entender como eram feitas as músicas que tocava acabou levando Guto para dentro do estúdio. Começava ali uma nova etapa de sua carreira, dedicada à composição e à produção musical.</p>
+        <p>Com mais de <b>200 milhões de reproduções</b> nas plataformas de streaming em trabalhos como compositor, produtor e mixador, Guto acumulou créditos em projetos com artistas nacionais e internacionais como <b>Steve Aoki</b>, <b>Cat Dealers</b>, <b>Felguk</b>, <b>JØRD</b>, <b>KVSH</b>, <b>Bian</b>, <b>Devochka</b>, <b>Sandro Silva</b>, <b>Choice</b>, <b>Camila Zasoul</b>, <b>Azzy</b> e <b>Valesca Popozuda</b>, transitando entre a música eletrônica, o pop, o rap e diferentes vertentes da música brasileira e latino-americana.</p></div>
           </div>
         </article>
 
         <article class="pp" id="cap-3" role="tabpanel" aria-labelledby="aba-3" inert>
-          <figure class="pp-foto foto-duo"><img src="assets/fotos/e-2-d.jpg" data-cor="assets/fotos/e-2.jpg" alt="Guto Guerra no estúdio" width="1400" height="933" loading="lazy"><figcaption class="mono">(03) Trilhas · Marcas e TV</figcaption></figure>
+          <figure class="pp-foto"><img src="assets/fotos/e-2.jpg" alt="Guto Guerra no estúdio" width="1400" height="933" loading="lazy"></figure>
           <div class="pp-col">
-            <p class="pp-n mono">Capítulo 03 / 05</p>
-            <h3 class="pp-titulo">Marcas, TV e um livro</h3>
-            <div class="cap-txt">        <p>Sua trajetória profissional também passou pela publicidade e pela televisão: autor do livro <i>“Music Branding: Qual é o som da sua marca?”</i>, Guto compôs trilhas sonoras para marcas como <b>Google</b> e <b>Coca-Cola</b>, além de desenvolver projetos musicais para grandes emissoras brasileiras, incluindo a trilha dos <b>Jogos Olímpicos de 2024 para a TV Globo</b>.</p></div>
-            <ul class="pp-tags mono"><li><span>Marca</span>Google</li><li><span>Marca</span>Coca-Cola</li><li><span>TV</span>Globo · Olimpíadas 2024</li><li><span>Livro</span>Music Branding</li></ul>
+            <h3 class="pp-titulo" data-t="cap3t">Marcas, TV e um livro</h3>
+            <div class="cap-txt" data-t="cap3">        <p>Sua trajetória profissional também passou pela publicidade e pela televisão: autor do livro <i>“Music Branding: Qual é o som da sua marca?”</i>, Guto compôs trilhas sonoras para marcas como <b>Google</b> e <b>Coca-Cola</b>, além de desenvolver projetos musicais para grandes emissoras brasileiras, incluindo a trilha dos <b>Jogos Olímpicos de 2024 para a TV Globo</b>.</p></div>
+            <ul class="pp-tags mono" data-t="tags"><li><span>Marca</span>Google</li><li><span>Marca</span>Coca-Cola</li><li><span>TV</span>Globo · Olimpíadas 2024</li><li><span>Livro</span>Music Branding</li></ul>
           </div>
         </article>
 
         <article class="pp" id="cap-4" role="tabpanel" aria-labelledby="aba-4" inert>
-          <figure class="pp-foto foto-duo"><img src="assets/fotos/a-jimmy2-d.jpg" data-cor="assets/fotos/a-jimmy2.jpg" alt="Guto Guerra conversando com Jimmy Cliff" width="1400" height="933" loading="lazy"><figcaption class="mono">(04) Jimmy Cliff · Música na Mochila</figcaption></figure>
+          <figure class="pp-foto"><img src="assets/fotos/a-jimmy2.jpg" alt="Guto Guerra conversando com Jimmy Cliff" width="1400" height="933" loading="lazy"></figure>
           <div class="pp-col">
-            <p class="pp-n mono">Capítulo 04 / 05</p>
-            <h3 class="pp-titulo">Globe-trotter</h3>
-            <div class="cap-txt">        <p>Só que sua relação com a música não esteve restrita às paredes do estúdio. Guto sempre foi um globe-trotter: durante três temporadas, apresentou a série de televisão <b>Música na Mochila</b>, viajando por todos os continentes para conhecer diferentes culturas musicais e tocar com artistas como Jimmy Cliff (Jamaica), Omara Portuondo (Cuba), Tove Lo (Suécia), Gustavo Santaolalla (Argentina), Tego Calderón (Porto Rico), Chichi Peralta (República Dominicana), Freshlyground e Mi Casa (África do Sul).</p>
+            <h3 class="pp-titulo" data-t="cap4t">Globe-trotter</h3>
+            <div class="cap-txt" data-t="cap4">        <p>Só que sua relação com a música não esteve restrita às paredes do estúdio. Guto sempre foi um globe-trotter: durante três temporadas, apresentou a série de televisão <b>Música na Mochila</b>, viajando por todos os continentes para conhecer diferentes culturas musicais e tocar com artistas como <b>Jimmy Cliff</b> (Jamaica), <b>Omara Portuondo</b> (Cuba), <b>Tove Lo</b> (Suécia), <b>Gustavo Santaolalla</b> (Argentina), <b>Tego Calderón</b> (Porto Rico), <b>Chichi Peralta</b> (República Dominicana), <b>Freshlyground</b> e <b>Mi Casa</b> (África do Sul).</p>
         <p>Tendo vivido no Brasil, na Inglaterra, na Holanda e na Espanha, e viajado por mais de <b>70 países</b>, Guto construiu uma bagagem musical que ultrapassa fronteiras geográficas e estilísticas.</p></div>
           </div>
         </article>
 
         <article class="pp" id="cap-5" role="tabpanel" aria-labelledby="aba-5" inert>
-          <figure class="pp-foto foto-duo"><img src="assets/fotos/r-v-d.jpg" data-cor="assets/fotos/r-v.jpg" alt="Yoyotracks com um disco de vinil diante de um muro de tijolos" width="1012" height="1800" loading="lazy"><figcaption class="mono">(05) Yoyotracks</figcaption></figure>
+          <figure class="pp-foto"><img src="assets/fotos/n-2.jpg" alt="Yoyo Tracks tocando ao ar livre, entre folhagens" width="1350" height="1800" loading="lazy"></figure>
           <div class="pp-col">
-            <p class="pp-n mono">Capítulo 05 / 05</p>
-            <h3 class="pp-titulo">De volta às pick-ups</h3>
-            <div class="cap-txt">        <p>Durante anos como produtor musical, Guto ajudou dezenas de artistas a materializarem suas visões em música. Mas, com o tempo, surgiu o desejo de transformar também toda a bagagem musical e cultural que havia acumulado em uma expressão artística própria. O retorno às pick-ups trouxe consigo a redescoberta de uma alegria que há muito não experimentava.</p>
-        <p class="cap-destaque">Yoyotracks nasce desse reencontro.</p>
+            <h3 class="pp-titulo" data-t="cap5t">De volta às pick-ups</h3>
+            <div class="cap-txt" data-t="cap5">        <p>Durante anos como produtor musical, Guto ajudou dezenas de artistas a materializarem suas visões em música. Mas, com o tempo, surgiu o desejo de transformar também toda a bagagem musical e cultural que havia acumulado em uma expressão artística própria. O retorno às pick-ups trouxe consigo a redescoberta de uma alegria que há muito não experimentava.</p>
+        <p class="cap-destaque">Yoyo Tracks nasce desse reencontro.</p>
         <p>Sob o lema “Grooves from the Global South”, o projeto tem o Afrobeats como eixo central e traduz uma visão da música como celebração de pessoas e culturas. Uma música capaz de atravessar fronteiras, aproximar realidades distintas e fazer da pista de dança um espaço de encontro entre iguais.</p></div>
           </div>
         </article>
@@ -258,262 +259,214 @@
 
       <div class="pasta-base mono">
         <span>Rio / SP · <b id="relogio">--:--:--</b></span>
-        <span class="pasta-nav"><button type="button" data-passo="-1" aria-label="Capítulo anterior">←</button><b class="pasta-idx">01</b> / 05<button type="button" data-passo="1" aria-label="Próximo capítulo">→</button></span>
-        <button class="link-copia" type="button" data-copiar="longa">Copiar biografia completa ⧉</button>
+        <span class="pasta-nav"><button type="button" data-passo="-1" aria-label="Capítulo anterior">←</button><b class="pasta-idx">1</b> / 5<button type="button" data-passo="1" aria-label="Próximo capítulo">→</button></span>
+        <button class="link-copia" type="button" data-copiar="longa"><span data-t="copiaBio">Copiar biografia completa</span> ⧉</button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== AO LADO DE (ref. Esfera) ===== -->
+<!-- ===== MÚSICA QUE ATRAVESSA FRONTEIRAS: polaroides, três por vez ===== -->
 <section class="artistas" id="artistas">
-  <div class="art-sticky">
-    <div class="art-trilho">
-      <figure class="art-f" data-nome="Jimmy Cliff" data-info="Música na Mochila · Jamaica" style="--hn:0.74;--yn:0"><img src="assets/fotos/a-jimmy.jpg" alt="Guto Guerra e Jimmy Cliff no estúdio" width="1276" height="718" loading="lazy"></figure>
-      <figure class="art-f art-f-bola" data-nome="Tove Lo" data-info="Música na Mochila · Suécia" style="--hn:0.48;--yn:.46"><img src="assets/fotos/a-tove.jpg" alt="Guto Guerra ao piano com Tove Lo" width="960" height="540" loading="lazy"></figure>
-      <figure class="art-f" data-nome="Cat Dealers · Bian" data-info="Estúdio" style="--hn:0.86;--yn:.06"><img src="assets/fotos/a-catdealers.jpg" alt="Guto Guerra com Cat Dealers e Bian no estúdio" width="1050" height="1400" loading="lazy"></figure>
-      <figure class="art-f art-f-meia" data-nome="Bob Sinclar" data-info="Backstage" style="--hn:0.5;--yn:.02"><img src="assets/fotos/a-bob.jpg" alt="Guto Guerra com Bob Sinclar" width="1400" height="786" loading="lazy"></figure>
-      <figure class="art-f" data-nome="Felguk · Bian" data-info="Estúdio" style="--hn:0.76;--yn:.16"><img src="assets/fotos/a-felguk.jpg" alt="Guto Guerra com Felguk e Bian no estúdio" width="1052" height="1400" loading="lazy"></figure>
-      <figure class="art-f" data-nome="Di Ferrero" data-info="Estúdio" style="--hn:0.58;--yn:0"><img src="assets/fotos/a-diferrero.jpg" alt="Guto Guerra com Di Ferrero no estúdio" width="1080" height="1080" loading="lazy"></figure>
-      <figure class="art-f" data-nome="Gloria Groove · Cleo" data-info="Estúdio" style="--hn:0.58;--yn:.36"><img src="assets/fotos/a-gloria.jpg" alt="Guto Guerra com Gloria Groove e Cleo no estúdio" width="1400" height="1050" loading="lazy"></figure>
-      <figure class="art-f" data-nome="Manu Gavassi · Paola Antonini" data-info="Estúdio" style="--hn:0.7;--yn:.04"><img src="assets/fotos/a-manu.jpg" alt="Guto Guerra com Manu Gavassi e Paola Antonini no estúdio" width="1400" height="1052" loading="lazy"></figure>
-    </div>
-    <aside class="art-painel">
-      <p class="mono rotulo">(04) — Ao lado de</p>
-      <h2 class="titulo titulo-m">Música feita com gente.</h2>
-      <p>Do estúdio à estrada: parcerias como produtor, compositor e mixador, e encontros com artistas de todos os continentes na série Música na Mochila.</p>
-      <div class="art-atual">
-        <p class="mono art-idx">Fig. <b>01</b> / 08</p>
-        <p class="art-nome">Jimmy Cliff</p>
-        <p class="mono art-info">Música na Mochila · Jamaica</p>
-      </div>
-      <div class="dica-arraste dica-art mono" aria-hidden="true">Role para ver mais <i>→</i><span class="art-prog"><b></b></span></div>
-    </aside>
+  <header class="cab cab-centro">
+    <h2 class="titulo" data-t="frontT">Música que atravessa <span class="lj">fronteiras</span></h2>
+    <p data-t="frontP">Do estúdio à estrada: parcerias como produtor, compositor e mixador, e encontros com artistas de todos os continentes na série Música na Mochila.</p>
+  </header>
+  <div class="polas" id="polas">
+    <figure class="pola"><img src="assets/fotos/a-jimmy2.jpg" alt="Guto Guerra com Jimmy Cliff" loading="lazy" draggable="false"><figcaption>Jimmy Cliff</figcaption></figure>
+    <figure class="pola"><img src="assets/fotos/a-catdealers.jpg" alt="Guto Guerra no estúdio com Cat Dealers e Bian" loading="lazy" draggable="false"><figcaption>Cat Dealers &amp; Bian</figcaption></figure>
+    <figure class="pola"><img src="assets/fotos/a-tove.jpg" alt="Guto Guerra ao piano com Tove Lo" loading="lazy" draggable="false"><figcaption>Tove Lo</figcaption></figure>
+    <figure class="pola"><img src="assets/fotos/a-felguk.jpg" alt="Guto Guerra com Felguk e Bian" loading="lazy" draggable="false"><figcaption>Felguk &amp; Bian</figcaption></figure>
+    <figure class="pola"><img src="assets/fotos/a-bob.jpg" alt="Guto Guerra com Bob Sinclar" loading="lazy" draggable="false"><figcaption>Bob Sinclar</figcaption></figure>
+    <figure class="pola"><img src="assets/fotos/a-diferrero-r.jpg" alt="Guto Guerra com Di Ferrero" loading="lazy" draggable="false"><figcaption>Di Ferrero</figcaption></figure>
+    <figure class="pola"><img src="assets/fotos/a-gloria.jpg" alt="Guto Guerra com Gloria Groove e Cleo" loading="lazy" draggable="false"><figcaption>Gloria Groove &amp; Cleo</figcaption></figure>
+    <figure class="pola"><img src="assets/fotos/a-manu.jpg" alt="Guto Guerra com Manu Gavassi e Paola Antonini" loading="lazy" draggable="false"><figcaption>Manu Gavassi &amp; Paola Antonini</figcaption></figure>
   </div>
+  <div class="polas-nav"><button type="button" data-pola="-1" aria-label="Fotos anteriores">←</button><button type="button" data-pola="1" aria-label="Próximas fotos">→</button></div>
 </section>
 
-<div class="letreiro" aria-label="Créditos selecionados em música eletrônica">
-  <p class="letreiro-rot mono">Créditos<br>eletrônicos</p>
-  <div class="letreiro-faixa"><div class="letreiro-anda">
-    <span>Steve Aoki</span><i></i><span>Cat Dealers</span><i></i><span>Bian</span><i></i><span>JØRD</span><i></i><span>KVSH</span><i></i><span>Felguk</span><i></i><span>Devochka</span><i></i><span>Sandro Silva</span><i></i><span>Redükt</span><i></i>
-  </div></div>
-</div>
-
+<!-- ===== COLABORAÇÕES: quatro letreiros ===== -->
 <section class="creditos" id="creditos">
-  <header class="cab cab-linha">
-    <div>
-      <p class="mono rotulo">(05) — Créditos</p>
-      <h2 class="titulo">Nos <span class="lj">créditos.</span></h2>
-    </div>
-    <p class="mono cinza">Toque para abrir</p>
-  </header>
-  <div class="acc">
-    <div class="acc-item aberto">
-      <h3><button type="button" class="acc-btn" id="acc-b-rap" aria-expanded="true" aria-controls="acc-p-rap"><span class="mono acc-n">01</span><span class="acc-t">Rap</span><span class="mono acc-q">13 nomes</span><span class="acc-mais" aria-hidden="true"></span></button></h3>
-      <div class="acc-corpo" id="acc-p-rap" role="region" aria-labelledby="acc-b-rap"><div class="acc-dentro">
-        <div class="acc-txt"><p class="mono rotulo">Como produtor, compositor e mixador</p><ul class="acc-nomes"><li>Choice</li><li>Camila Zasoul</li><li>UM44K</li><li>Azzy</li><li>Lourena</li><li>BigJow</li><li>Spvic</li><li>Luccas Carlos</li><li>Derxan</li><li>Babidi</li><li>Natalhão</li><li>WinniT</li><li>SD9</li></ul></div>
-        <figure class="acc-foto"><img src="assets/fotos/e-6-d.jpg" alt="Guto Guerra no estúdio" loading="lazy"></figure>
-      </div></div>
-    </div>
-    <div class="acc-item">
-      <h3><button type="button" class="acc-btn" id="acc-b-pop" aria-expanded="false" aria-controls="acc-p-pop"><span class="mono acc-n">02</span><span class="acc-t">Pop Brasil</span><span class="mono acc-q">15 nomes</span><span class="acc-mais" aria-hidden="true"></span></button></h3>
-      <div class="acc-corpo" id="acc-p-pop" role="region" aria-labelledby="acc-b-pop" inert><div class="acc-dentro">
-        <div class="acc-txt"><p class="mono rotulo">Como produtor, compositor e mixador</p><ul class="acc-nomes"><li>Valesca Popozuda</li><li>Di Ferrero</li><li>Cleo</li><li>Jade Baraldo</li><li>Mar Aberto</li><li>Donatto</li><li>Brunetta</li><li>Bom Gosto</li><li>Romero Ferro</li><li>Lucy Alves</li><li>Michele Andrade</li><li>Lia Paris</li><li>Pris</li><li>Alice Caymmi</li><li>Saudade</li></ul></div>
-        <figure class="acc-foto"><img src="assets/fotos/a-diferrero-d.jpg" alt="Guto Guerra com Di Ferrero no estúdio" loading="lazy"></figure>
-      </div></div>
-    </div>
-    <div class="acc-item">
-      <h3><button type="button" class="acc-btn" id="acc-b-ele" aria-expanded="false" aria-controls="acc-p-ele"><span class="mono acc-n">03</span><span class="acc-t">Eletrônica</span><span class="mono acc-q">9 nomes</span><span class="acc-mais" aria-hidden="true"></span></button></h3>
-      <div class="acc-corpo" id="acc-p-ele" role="region" aria-labelledby="acc-b-ele" inert><div class="acc-dentro">
-        <div class="acc-txt"><p class="mono rotulo">Parcerias e créditos em música eletrônica</p><ul class="acc-nomes"><li>Steve Aoki</li><li>Cat Dealers</li><li>Bian</li><li>JØRD</li><li>KVSH</li><li>Felguk</li><li>Devochka</li><li>Sandro Silva</li><li>Redükt</li></ul></div>
-        <figure class="acc-foto"><img src="assets/fotos/a-catdealers-d.jpg" alt="Guto Guerra com Cat Dealers e Bian no estúdio" loading="lazy"></figure>
-      </div></div>
-    </div>
-    <div class="acc-item">
-      <h3><button type="button" class="acc-btn" id="acc-b-mochila" aria-expanded="false" aria-controls="acc-p-mochila"><span class="mono acc-n">04</span><span class="acc-t">Música na Mochila</span><span class="mono acc-q">8 nomes</span><span class="acc-mais" aria-hidden="true"></span></button></h3>
-      <div class="acc-corpo" id="acc-p-mochila" role="region" aria-labelledby="acc-b-mochila" inert><div class="acc-dentro">
-        <div class="acc-txt"><p class="mono rotulo">Série de TV · três temporadas, todos os continentes</p><ul class="acc-nomes"><li>Jimmy Cliff <small>Jamaica</small></li><li>Omara Portuondo <small>Cuba</small></li><li>Tove Lo <small>Suécia</small></li><li>Gustavo Santaolalla <small>Argentina</small></li><li>Tego Calderón <small>Porto Rico</small></li><li>Chichi Peralta <small>Rep. Dominicana</small></li><li>Freshlyground <small>África do Sul</small></li><li>Mi Casa <small>África do Sul</small></li></ul></div>
-        <figure class="acc-foto"><img src="assets/fotos/a-tove-d.jpg" alt="Guto Guerra ao piano com Tove Lo" loading="lazy"></figure>
-      </div></div>
-    </div>
+  <header class="cab"><h2 class="titulo" data-t="colab">Colaborações</h2></header>
+  <div class="letreiro" style="--cor:var(--laranja);--dur:46s">
+    <p class="letreiro-rot mono" data-t="cEle">Música eletrônica</p>
+    <div class="letreiro-faixa"><ul class="letreiro-anda"><li>Cat Dealers</li><li>Bian</li><li class="destaque">Steve Aoki</li><li>JØRD</li><li>KVSH</li><li>Felguk</li><li>Devochka</li><li>Sandro Silva</li><li>Redükt</li></ul></div>
+  </div>
+  <div class="letreiro volta" style="--cor:var(--oliva);--dur:58s">
+    <p class="letreiro-rot mono">Rap</p>
+    <div class="letreiro-faixa"><ul class="letreiro-anda"><li>Choice</li><li>Camila Zasoul</li><li>UM44K</li><li>Azzy</li><li>Lourena</li><li>BigJow</li><li>Spvic</li><li>Luccas Carlos</li><li>Derxan</li><li>Babidi</li><li>Natalhão</li><li>WinniT</li><li>SD9</li></ul></div>
+  </div>
+  <div class="letreiro" style="--cor:var(--marrom);--dur:70s">
+    <p class="letreiro-rot mono" data-t="cPop">Pop Brasil</p>
+    <div class="letreiro-faixa"><ul class="letreiro-anda"><li>Valesca Popozuda</li><li>Di Ferrero</li><li>Cleo</li><li>Jade Baraldo</li><li>Mar Aberto</li><li>Donatto</li><li>Brunetta</li><li>Bom Gosto</li><li>Romero Ferro</li><li>Lucy Alves</li><li>Michele Andrade</li><li>Lia Paris</li><li>Pris</li><li>Alice Caymmi</li><li>Saudade</li></ul></div>
+  </div>
+  <div class="letreiro volta" style="--cor:var(--ambar);--dur:52s">
+    <p class="letreiro-rot mono" data-t="cTv">Música na Mochila na TV</p>
+    <div class="letreiro-faixa"><ul class="letreiro-anda"><li>Jimmy Cliff</li><li>Omara Portuondo</li><li>Tove Lo</li><li>Gustavo Santaolalla</li><li>Tego Calderón</li><li>Chichi Peralta</li><li>Freshlyground</li><li>Mi Casa</li></ul></div>
   </div>
 </section>
 
 <!-- ===== NÚMEROS ===== -->
 <section class="numeros" id="numeros">
-  <div data-cx="grain-gradient" data-c1="#F16325" data-c2="#FF9A55" data-c3="#E04E17" data-c4="#FBBF8E" data-cor-fundo="#F26A2E" data-forma="0" data-ruido="0.32" data-intensidade="0.55" data-suavidade="0.7" data-velocidade="0.6"></div>
-  <header class="cab">
-    <p class="mono rotulo">(06) — Em números</p>
-  </header>
+  <div data-cx="grain-gradient" data-c1="#F16325" data-c2="#F9A64A" data-c3="#D26F12" data-c4="#FBD08E" data-cor-fundo="#F07A2C" data-forma="0" data-ruido="0.32" data-intensidade="0.55" data-suavidade="0.8" data-velocidade="0.6"></div>
   <div class="num-grade">
-    <div class="num"><p class="num-v num-branco"><span class="conta" data-ate="200">0</span>M+</p><p class="num-t">Streams como compositor, produtor e mixador</p></div>
-    <div class="num"><p class="num-v">Top <span class="conta" data-ate="1">0</span>%</p><p class="num-t">Dos produtores e compositores, segundo a Muso.AI</p></div>
-    <div class="num"><p class="num-v"><span class="conta" data-ate="70">0</span>+</p><p class="num-t">Países visitados</p></div>
-    <div class="num"><p class="num-v"><span class="conta" data-ate="3">0</span></p><p class="num-t">Temporadas de Música na Mochila</p></div>
+    <div class="num"><p class="num-v num-branco"><span class="conta" data-ate="200">0</span>M+</p><p class="num-t" data-t="n1">Streams como compositor, produtor e mixador</p></div>
+    <div class="num"><p class="num-v">Top <span class="conta" data-ate="1">0</span>%</p><p class="num-t" data-t="n2">Dos produtores e compositores, segundo a Muso.AI</p></div>
+    <div class="num"><p class="num-v"><span class="conta" data-ate="70">0</span>+</p><p class="num-t" data-t="n3">Países visitados</p></div>
+    <div class="num"><p class="num-v"><span class="conta" data-ate="3">0</span></p><p class="num-t" data-t="n4">Temporadas de Música na Mochila</p></div>
   </div>
 </section>
 
-<!-- ===== OUÇA ===== -->
+<!-- ===== OUÇA: as três propostas passam juntas, mudas e monocromáticas; o clique abre grande, com som ===== -->
 <section class="ouca" id="ouca">
-  <header class="cab">
-    <p class="mono rotulo">(07) — Ouça</p>
-    <h2 class="titulo">O passado é para ser visto. <span class="lj">O presente é para ser ouvido.</span></h2>
-  </header>
-  <div class="abas" role="tablist" aria-label="Frentes">
-    <button role="tab" type="button" aria-selected="true" aria-controls="aba-sets" id="t-sets"><span class="mono">01</span>DJ Sets</button>
-    <button role="tab" type="button" aria-selected="false" aria-controls="aba-dub" id="t-dub" tabindex="-1"><span class="mono">02</span>Dub Remixes</button>
-    <button role="tab" type="button" aria-selected="false" aria-controls="aba-live" id="t-live" tabindex="-1"><span class="mono">03</span>Live Sessions</button>
+  <header class="cab"><h2 class="titulo" data-t="mOuca">Ouça</h2></header>
+  <div class="fio" aria-hidden="true"><i></i></div>
+  <div class="ids" id="ids">
+    <article class="id-p" style="--c:var(--laranja)" data-yt="o9qz9SSHfT0" data-lista="PLlAZWgfml7BuQE2rqsYMSdbv5qdpwOooA">
+      <video src="assets/video/id-sets.mp4" poster="assets/video/id-sets.jpg" muted loop playsinline preload="none" data-auto></video>
+      <button class="id-abre" type="button" aria-expanded="false"><span class="id-play" aria-hidden="true">▶</span><span class="id-nome">DJ Sets</span><span class="id-desc" data-t="id1">Afrobeats luminoso e envolvente, com percussão orgânica, apelo pop e graves presentes.</span></button>
+      <div class="id-player"></div>
+    </article>
+    <article class="id-p" style="--c:var(--oliva)" data-yt="XuR0Op1TN_k" data-lista="PLlAZWgfml7BvfSWjagnx0uTgIOZvnAoNm">
+      <video src="assets/video/id-dub.mp4" poster="assets/video/id-dub.jpg" muted loop playsinline preload="none" data-auto></video>
+      <button class="id-abre" type="button" aria-expanded="false"><span class="id-play" aria-hidden="true">▶</span><span class="id-nome">Dub Remixes</span><span class="id-desc" data-t="id2">Remixes originais em linguagem dub: reinterpretação e manipulação sonora em tempo real.</span></button>
+      <div class="id-player"></div>
+    </article>
+    <article class="id-p" style="--c:var(--marrom)" data-yt="RR9w3bJeicg" data-lista="PLlAZWgfml7BtiCtcc3RfROsMDOOEGv30p">
+      <video src="assets/video/id-live.mp4" poster="assets/video/id-live.jpg" style="object-position:70% 50%" muted loop playsinline preload="none" data-auto></video>
+      <button class="id-abre" type="button" aria-expanded="false"><span class="id-play" aria-hidden="true">▶</span><span class="id-nome">Live Sessions</span><span class="id-desc" data-t="id3">Produções autorais gravadas ao vivo com músicos dentro do estúdio.</span></button>
+      <div class="id-player"></div>
+    </article>
   </div>
-  <div class="paineis">
-    <div class="painel" role="tabpanel" id="aba-sets" aria-labelledby="t-sets">
-      <div class="painel-txt">
-        <h3>Afrobeats DJ Sets</h3>
-        <p>Sets de Afrobeats luminoso e envolvente, entre 90 e 115 BPM: harmonias uplifting, percussão orgânica, apelo pop e graves presentes.</p>
-        <a class="link-seta" href="https://www.youtube.com/playlist?list=PLlAZWgfml7BuQE2rqsYMSdbv5qdpwOooA" target="_blank" rel="noopener">Playlist no YouTube ↗</a>
-      </div>
-      <div class="painel-video" data-yt="o9qz9SSHfT0" data-lista="PLlAZWgfml7BuQE2rqsYMSdbv5qdpwOooA"></div>
-    </div>
-    <div class="painel" role="tabpanel" id="aba-dub" aria-labelledby="t-dub" hidden>
-      <div class="painel-txt">
-        <h3>Dub Versions</h3>
-        <p>Remixes originais com performances em linguagem dub: reinterpretação e manipulação sonora em tempo real.</p>
-        <a class="link-seta" href="https://www.youtube.com/playlist?list=PLlAZWgfml7BvfSWjagnx0uTgIOZvnAoNm" target="_blank" rel="noopener">Playlist no YouTube ↗</a>
-      </div>
-      <div class="painel-video" data-yt="XuR0Op1TN_k" data-lista="PLlAZWgfml7BvfSWjagnx0uTgIOZvnAoNm"></div>
-    </div>
-    <div class="painel" role="tabpanel" id="aba-live" aria-labelledby="t-live" hidden>
-      <div class="painel-txt">
-        <h3>Afrobeats Live Sessions</h3>
-        <p>Produções autorais gravadas ao vivo com músicos dentro do estúdio.</p>
-        <a class="link-seta" href="https://www.youtube.com/playlist?list=PLlAZWgfml7BtiCtcc3RfROsMDOOEGv30p" target="_blank" rel="noopener">Playlist no YouTube ↗</a>
-      </div>
-      <div class="painel-video" data-yt="RR9w3bJeicg" data-lista="PLlAZWgfml7BtiCtcc3RfROsMDOOEGv30p"></div>
-    </div>
+  <div class="sp-cab">
+    <h3 class="titulo titulo-m" data-t="spT">Yoyo no Spotify</h3>
+    <p data-t="spP">Siga o perfil para acompanhar os próximos lançamentos.</p>
+    <a class="btn btn-laranja" href="https://open.spotify.com/artist/0X813faPRmYEvgsc5foonA" target="_blank" rel="noopener"><span data-t="spB">Seguir no Spotify</span> <i aria-hidden="true">↗</i></a>
   </div>
-  <div class="spotify-embed">
-    <iframe title="Yoyotracks no Spotify" src="https://open.spotify.com/embed/artist/0X813faPRmYEvgsc5foonA?utm_source=generator&amp;theme=0" width="100%" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+  <div class="faixas-cel">
+    <a href="https://open.spotify.com/track/4wm9itii9U6Kv7aPaB9wAn" target="_blank" rel="noopener"><img src="assets/capas/camera-lenta.jpg" alt="" width="240" height="240" loading="lazy"><span><b>Câmera Lenta</b>Yoyo Tracks, Ceejay, Gabby Katz</span><i aria-hidden="true">▶</i></a>
+    <a href="https://open.spotify.com/track/2l3kJ8SutlkAmFSR11NSfM" target="_blank" rel="noopener"><img src="assets/capas/sintonia.jpg" alt="" width="240" height="240" loading="lazy"><span><b>Sintonia</b>Gabriel Do Valle, Jade Guedes, Yoyo Tracks</span><i aria-hidden="true">▶</i></a>
+    <a href="https://open.spotify.com/track/1yYgUWH82lFTDNepJEczrr" target="_blank" rel="noopener"><img src="assets/capas/faz-balancar.jpg" alt="" width="240" height="240" loading="lazy"><span><b>Faz Balançar</b>Yoyo Tracks, Tállia, Tainá Seabra</span><i aria-hidden="true">▶</i></a>
+    <a href="https://open.spotify.com/track/6AvnaQKRj4Y4tZfAuQClCG" target="_blank" rel="noopener"><img src="assets/capas/grateful.jpg" alt="" width="240" height="240" loading="lazy"><span><b>Grateful (Afrobeats Remix)</b>Yoyo Tracks, Pris</span><i aria-hidden="true">▶</i></a>
+  </div>
+  <div class="faixas">
+    <iframe title="Câmera Lenta no Spotify" src="https://open.spotify.com/embed/track/4wm9itii9U6Kv7aPaB9wAn" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    <iframe title="Sintonia no Spotify" src="https://open.spotify.com/embed/track/2l3kJ8SutlkAmFSR11NSfM" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    <iframe title="Faz Balançar no Spotify" src="https://open.spotify.com/embed/track/1yYgUWH82lFTDNepJEczrr" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    <iframe title="Grateful (Afrobeats Remix) no Spotify" src="https://open.spotify.com/embed/track/6AvnaQKRj4Y4tZfAuQClCG" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
   </div>
 </section>
 
-<!-- ===== AO VIVO (ref. Douglas) ===== -->
-<section class="aovivo" id="aovivo">
-  <header class="cab cab-linha">
-    <div>
-      <p class="mono rotulo">(08) — Ao vivo</p>
-      <h2 class="titulo">Ao vivo, <span class="lj">com som.</span></h2>
-    </div>
-    <p class="mono cinza">Toque para ouvir</p>
-  </header>
-  <div class="clipes">
-    <button class="clipe" type="button" data-src="assets/video/live-1.mp4"><video src="assets/video/live-1.mp4" poster="assets/video/live-1.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-t mono"><b>Mix 01</b><span>0:15</span></span><span class="clipe-play" aria-hidden="true">▶</span></button>
-    <button class="clipe" type="button" data-src="assets/video/live-2.mp4"><video src="assets/video/live-2.mp4" poster="assets/video/live-2.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-t mono"><b>Mix 02</b><span>0:15</span></span><span class="clipe-play" aria-hidden="true">▶</span></button>
-    <button class="clipe" type="button" data-src="assets/video/live-3.mp4"><video src="assets/video/live-3.mp4" poster="assets/video/live-3.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-t mono"><b>Mix 03</b><span>0:15</span></span><span class="clipe-play" aria-hidden="true">▶</span></button>
-    <button class="clipe" type="button" data-src="assets/video/live-4.mp4"><video src="assets/video/live-4.mp4" poster="assets/video/live-4.jpg" muted loop playsinline preload="none" data-auto></video><span class="clipe-t mono"><b>Mix 04</b><span>0:15</span></span><span class="clipe-play" aria-hidden="true">▶</span></button>
+<!-- ===== GALERIA EM PROFUNDIDADE: letra preta; onde a foto passa, a letra vira uma janela de câmera de calor ===== -->
+<section class="conceito" id="conceito">
+  <h2 class="so-leitor">Grooves from the Global South</h2>
+  <div class="cc-sticky" aria-hidden="true">
+    <div class="cc-letra"></div>
+    <div class="cc-cena"></div>
+    <div class="cc-calor"><div class="cc-cena"></div></div>
   </div>
 </section>
 
-<!-- ===== SONORIDADE E ONDE TOCA (identidade musical do brand kit) ===== -->
-<section class="som" id="som">
-  <header class="cab">
-    <p class="mono rotulo">(09) — Sonoridade</p>
-    <h2 class="titulo">90–115 <span class="lj">BPM.</span></h2>
-  </header>
-  <dl class="tabela">
-    <div><dt class="mono">Gênero</dt><dd>Afrobeats e grooves do Sul Global</dd></div>
-    <div><dt class="mono">Território</dt><dd>Brasil, África, diásporas africanas e América Latina</dd></div>
-    <div><dt class="mono">Som</dt><dd>Harmonias uplifting, guitarras e synths percussivos, percussão orgânica, apelo pop, punch e graves presentes. A diversidade de referências culturais convive com a força rítmica e a pressão sonora.</dd></div>
-    <div><dt class="mono">Frentes</dt><dd>DJ sets · Remixes originais com performance dub · Produções autorais gravadas ao vivo com músicos</dd></div>
-  </dl>
-
-  <p class="mono rotulo dif-rot">Diferenciais</p>
-  <ol class="difs" id="difs">
-    <li data-foto="assets/fotos/o-4-d.jpg"><span class="mono">01</span>Trajetória profissional como DJ e produtor</li>
-    <li data-foto="assets/fotos/o-10-d.jpg"><span class="mono">02</span>Curadoria musical com identidade própria</li>
-    <li data-foto="assets/fotos/e-4-d.jpg"><span class="mono">03</span>Repertório autoral</li>
-    <li data-foto="assets/fotos/e-5-d.jpg"><span class="mono">04</span>Colaboração com músicos e gravações ao vivo</li>
-    <li data-foto="assets/fotos/clube-d.jpg"><span class="mono">05</span>Reinterpretação e manipulação sonora em tempo real, na linguagem dub</li>
-  </ol>
-  <figure class="dif-foto" aria-hidden="true"><img alt=""></figure>
-</section>
-
-<!-- ===== REDES (dinâmica dos cards) ===== -->
+<!-- ===== REDES: cada cartão com uma cara ===== -->
 <section class="siga" id="siga">
-  <header class="cab cab-linha">
-    <div>
-      <p class="mono rotulo">(10) — Redes</p>
-      <h2 class="titulo">Siga <span class="lj">o Yoyo.</span></h2>
-    </div>
-  </header>
+  <header class="cab"><h2 class="titulo" data-t="siga">Siga <span class="lj">Yoyo</span></h2></header>
+  <div class="fio" aria-hidden="true"><i></i></div>
   <div class="redes">
-    <a class="rede" href="https://www.instagram.com/yoyotracks/" target="_blank" rel="noopener"><span class="mono">01</span><b>Instagram</b><span class="rede-at">@yoyotracks</span><i class="mono">Abrir ↗</i></a>
-    <a class="rede rede-laranja" href="https://open.spotify.com/artist/0X813faPRmYEvgsc5foonA" target="_blank" rel="noopener"><span class="mono">02</span><b>Spotify</b><span class="rede-at">Yoyotracks</span><i class="mono">Ouvir ↗</i></a>
-    <a class="rede" href="https://www.youtube.com/@yoyotracks" target="_blank" rel="noopener"><span class="mono">03</span><b>YouTube</b><span class="rede-at">@yoyotracks</span><i class="mono">Assistir ↗</i></a>
-    <a class="rede rede-laranja" href="https://www.tiktok.com/@yoyotracks" target="_blank" rel="noopener"><span class="mono">04</span><b>TikTok</b><span class="rede-at">@yoyotracks</span><i class="mono">Abrir ↗</i></a>
+    <a class="rede rede-ig" href="https://www.instagram.com/yoyotracks/" target="_blank" rel="noopener">
+      <span class="rede-fotos" aria-hidden="true"><span><img src="assets/fotos/r-p.jpg" alt="" loading="lazy"><img class="ht" src="assets/fotos/r-p-ht.webp" alt="" loading="lazy"></span><span><img src="assets/fotos/r-v.jpg" alt="" loading="lazy"><img class="ht" src="assets/fotos/r-v-ht.webp" alt="" loading="lazy"></span><span><img src="assets/fotos/n-4.jpg" alt="" loading="lazy"><img class="ht" src="assets/fotos/n-4-ht.webp" alt="" loading="lazy"></span></span>
+      <span class="rede-pe"><b>Instagram</b><span>@yoyotracks</span></span><i aria-hidden="true">↗</i></a>
+    <a class="rede rede-sp" href="https://open.spotify.com/artist/0X813faPRmYEvgsc5foonA" target="_blank" rel="noopener">
+      <span class="rede-eq" aria-hidden="true"></span>
+      <span class="rede-pe"><b>Spotify</b><span>Yoyo Tracks</span></span><i aria-hidden="true">↗</i></a>
+    <a class="rede rede-yt" href="https://www.youtube.com/@yoyotracks" target="_blank" rel="noopener">
+      <video src="assets/video/yt-dj.mp4" poster="assets/video/yt-dj.jpg" muted loop playsinline preload="none" data-auto aria-hidden="true"></video>
+      <span class="rede-pe"><b>YouTube</b><span>@yoyotracks</span></span><i aria-hidden="true">↗</i></a>
+    <a class="rede rede-tk" href="https://www.tiktok.com/@yoyotracks" target="_blank" rel="noopener">
+      <span class="rede-sol" aria-hidden="true"></span>
+      <span class="rede-pe"><b>TikTok</b><span>@yoyotracks</span></span><i aria-hidden="true">↗</i></a>
   </div>
 </section>
 
-<!-- ===== PRESS KIT (ref. Douglas) ===== -->
+<!-- ===== PRESS KIT ===== -->
 <section class="presskit" id="presskit">
   <div class="pk-pilha" aria-hidden="true">
-    <img src="assets/fotos/r-s-d.jpg" alt="" width="1350" height="1800" loading="lazy">
-    <img src="assets/fotos/r-q-d.jpg" alt="" width="1350" height="1800" loading="lazy">
-    <img src="assets/fotos/o-14-d.jpg" alt="" width="693" height="1400" loading="lazy">
+    <img src="assets/fotos/n-4.jpg" alt="" width="1350" height="1800" loading="lazy">
+    <img src="assets/fotos/n-3.jpg" alt="" width="1350" height="1800" loading="lazy">
+    <img src="assets/fotos/n-2.jpg" alt="" width="1350" height="1800" loading="lazy">
   </div>
   <div class="pk-txt">
-    <p class="mono rotulo">(11) — Press kit</p>
-    <h2 class="titulo">Fotos e logos <span class="lj">em alta.</span></h2>
-    <p>Tudo pronto para flyer, divulgação e imprensa: fotos em alta com e sem filtro, logotipos com fundo transparente, release curto e biografia completa e as redes, numa pasta só.</p>
+    <h2 class="titulo" data-t="pkT">Fotos e logos <span class="lj">em alta</span></h2>
+    <p data-t="pkP">Tudo pronto para flyer, divulgação e imprensa: fotos em alta, logotipos com fundo transparente, release curto, biografia completa e as redes, numa pasta só.</p>
     <div class="pk-botoes">
-      <a class="btn btn-laranja" href="assets/presskit-yoyotracks.zip" download>Baixar presskit (.zip) <i aria-hidden="true">↓</i></a>
+      <a class="btn btn-laranja" href="assets/presskit-yoyotracks.zip" download><span data-t="pkB">Baixar presskit (.zip)</span> <i aria-hidden="true">↓</i></a>
     </div>
   </div>
 </section>
 
-<!-- ===== OBRIGADO em línguas do Sul Global (texto em cilindro 3D) ===== -->
+<!-- ===== OBRIGADO, com a bandeira de cada idioma ===== -->
 <section class="obrigado" aria-label="Obrigado em línguas do Sul Global">
-  <p class="mono rotulo ob-rot">Obrigado · em línguas do Sul Global</p>
-  <div class="ob-cil" data-cx="text-cylinder" data-faces="20" data-voltas="1.1">
-    <span data-item>Obrigado.</span><span data-item><em>Asante.</em></span><span data-item>Gracias.</span><span data-item><em>Ngiyabonga.</em></span><span data-item>Aguyje.</span>
-    <span data-item><em>Dhanyavaad.</em></span><span data-item>Medaase.</span><span data-item><em>Terima kasih.</em></span><span data-item>Shukran.</span><span data-item><em>Salamat.</em></span>
-    <span data-item>Sulpayki.</span><span data-item><em>Daalụ.</em></span><span data-item>Na gode.</span><span data-item><em>Cảm ơn.</em></span><span data-item>Mèsi.</span>
-    <span data-item><em>Amesegenallo.</em></span><span data-item>Nandri.</span><span data-item><em>Yuspajara.</em></span><span data-item>Chaltu may.</span><span data-item><em>Xièxie.</em></span>
+  <div class="ob-cil" data-cx="text-cylinder" data-faces="20" data-voltas=".95">
+    <span data-item class="c0">Obrigado<img src="assets/bandeiras/br.svg" alt=""></span>
+    <span data-item class="c1">Asante<img src="assets/bandeiras/tz.svg" alt=""></span>
+    <span data-item class="c2">Gracias<img src="assets/bandeiras/mx.png" alt=""></span>
+    <span data-item class="c0">Ngiyabonga<img src="assets/bandeiras/za.svg" alt=""></span>
+    <span data-item class="c1">Aguyje<img src="assets/bandeiras/py.svg" alt=""></span>
+    <span data-item class="c2">Dhanyavaad<img src="assets/bandeiras/in.svg" alt=""></span>
+    <span data-item class="c0">Medaase<img src="assets/bandeiras/gh.svg" alt=""></span>
+    <span data-item class="c1">Terima kasih<img src="assets/bandeiras/id.svg" alt=""></span>
+    <span data-item class="c2">Shukran<img src="assets/bandeiras/sa.svg" alt=""></span>
+    <span data-item class="c0">Salamat<img src="assets/bandeiras/ph.svg" alt=""></span>
+    <span data-item class="c1">Sulpayki<img src="assets/bandeiras/pe.svg" alt=""></span>
+    <span data-item class="c2">Daalụ<img src="assets/bandeiras/ng.svg" alt=""></span>
+    <span data-item class="c0">Na gode<img src="assets/bandeiras/ne.svg" alt=""></span>
+    <span data-item class="c1">Cảm ơn<img src="assets/bandeiras/vn.svg" alt=""></span>
+    <span data-item class="c2">Mèsi<img src="assets/bandeiras/ht.png" alt=""></span>
+    <span data-item class="c0">Amesegenallo<img src="assets/bandeiras/et.svg" alt=""></span>
+    <span data-item class="c1">Nandri<img src="assets/bandeiras/lk.svg" alt=""></span>
+    <span data-item class="c2">Yuspajara<img src="assets/bandeiras/bo.png" alt=""></span>
+    <span data-item class="c0">Chaltu may<img src="assets/bandeiras/cl.svg" alt=""></span>
+    <span data-item class="c1">Xièxie<img src="assets/bandeiras/cn.svg" alt=""></span>
   </div>
 </section>
 
-<!-- ===== BOOKING (ref. Douglas: "Vamos fechar a sua data?") ===== -->
+<!-- ===== BOOKING ===== -->
 <section class="booking" id="booking">
   <div class="bk-grade">
-    <figure class="bk-foto"><span class="bk-bola" aria-hidden="true"></span><img src="assets/fotos/r-p-d.jpg" alt="Yoyotracks caminhando entre folhagens com um disco de vinil" width="1350" height="1800" loading="lazy"><figcaption class="mono">Fig. 11</figcaption></figure>
+    <figure class="bk-foto"><img src="assets/fotos/r-q.jpg" alt="Yoyo Tracks de óculos escuros e fones, entre folhagens" width="1350" height="1800" loading="lazy"></figure>
     <div class="bk-txt">
-      <p class="mono rotulo">(12) — Booking</p>
-      <h2 class="titulo">Vamos fechar <span class="lj">a sua data?</span></h2>
-      <a class="bk-card" href="https://www.instagram.com/leohafner/" target="_blank" rel="noopener">
-        <span class="mono">Management &amp; Booking</span>
+      <h2 class="titulo" data-t="bkT">Vamos fechar <span>a sua data?</span></h2>
+      <div class="bk-card">
+        <span class="mono">Booking</span>
         <b>Leo Hafner</b>
-        <span class="bk-at">@leohafner</span>
-        <i class="btn btn-laranja">Falar com o Leo ↗</i>
-      </a>
-      <dl class="bk-ficha mono">
-        <div><dt>Formatos</dt><dd>DJ set · Dub · Live</dd></div>
-      </dl>
+        <a class="bk-at" href="mailto:contact@yoyotracks.com">contact@yoyotracks.com</a>
+        <a class="bk-at" href="https://wa.me/5521972706435" target="_blank" rel="noopener">+55 21 97270-6435</a>
+        <div class="bk-botoes">
+          <a class="btn btn-laranja" href="https://wa.me/5521972706435" target="_blank" rel="noopener">WhatsApp <i aria-hidden="true">↗</i></a>
+          <a class="btn btn-claro" href="mailto:contact@yoyotracks.com"><span data-t="bkE">Enviar e-mail</span> <i aria-hidden="true">↗</i></a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- ===== RODAPÉ: a logo de novo, com o ioiô ===== -->
-<footer class="rodape">
-  <div class="rod-logo" id="rod-logo" tabindex="0" aria-label="Yoyotracks">
-    <span class="yo-fio"></span>
-    <span class="yo-bola"></span>
-    <img class="yo-letras" src="assets/logo/emp-letras.svg" alt="Yoyotracks" width="1075" height="860" loading="lazy">
+<!-- ===== RODAPÉ: o sol da logo nasce atrás do horizonte e reflete na água ===== -->
+<footer class="rodape" id="rodape">
+  <div class="rod-ceu">
+    <div class="rod-logo" id="rod-logo">
+      <span class="yo-bola"></span>
+      <img class="yo-letras" src="assets/logo/emp-letras.svg" alt="Yoyo Tracks" width="1075" height="860" loading="lazy">
+    </div>
   </div>
-  <p class="mono rod-lema">Grooves from the Global South</p>
-  <div class="rod-linha mono">
-    <span>© 2027 Yoyotracks · Mídia Kit 2027</span>
-    <nav aria-label="Redes"><a href="https://www.instagram.com/yoyotracks/" target="_blank" rel="noopener">Instagram</a><a href="https://open.spotify.com/artist/0X813faPRmYEvgsc5foonA" target="_blank" rel="noopener">Spotify</a><a href="https://www.youtube.com/@yoyotracks" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@yoyotracks" target="_blank" rel="noopener">TikTok</a></nav>
-    <a href="#hero">Voltar ao topo ↑</a>
+  <div class="rod-mar">
+    <div class="reflexo" id="reflexo" aria-hidden="true"></div>
+    <div class="fio" aria-hidden="true"><i></i></div>
+    <div class="rod-linha mono">
+      <span>© 2027 Yoyo Tracks</span>
+      <nav aria-label="Redes"><a href="https://www.instagram.com/yoyotracks/" target="_blank" rel="noopener">Instagram</a><a href="https://open.spotify.com/artist/0X813faPRmYEvgsc5foonA" target="_blank" rel="noopener">Spotify</a><a href="https://www.youtube.com/@yoyotracks" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@yoyotracks" target="_blank" rel="noopener">TikTok</a></nav>
+      <a href="#hero"><span data-t="topo">Voltar ao topo</span> ↑</a>
+    </div>
   </div>
 </footer>
 
@@ -523,6 +476,7 @@
 </div>
 <div class="aviso mono" id="aviso" role="status" aria-live="polite"></div>
 
+<script src="en.js"></script>
 <script src="app.js"></script>
 <script src="assets/cx/grain-gradient.js"></script>
 <script src="assets/cx/text-cylinder.js"></script>

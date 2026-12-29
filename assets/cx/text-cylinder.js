@@ -7,7 +7,7 @@
     el.classList.add("cx-tcyl");
     var cil = document.createElement("div"); cil.className = "cx-tcyl-cil"; cil.setAttribute("aria-hidden", "true");
     var faces = [];
-    for (var i = 0; i < N; i++) { var f = document.createElement("p"); f.className = "cx-tcyl-face"; f.innerHTML = itens[i % itens.length].innerHTML; cil.appendChild(f); faces.push(f); }
+    for (var i = 0; i < N; i++) { var f = document.createElement("p"); f.className = "cx-tcyl-face"; f.innerHTML = itens[i % itens.length].innerHTML; f.className += " " + itens[i % itens.length].className; cil.appendChild(f); faces.push(f); }
     itens.forEach(function (it) { it.classList.add("cx-tcyl-sr"); it.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"; });
     el.appendChild(cil);
     var R = 0, ang = 0, alvo = 0, raf = 0, passo = 360 / N;
@@ -21,13 +21,14 @@
       cil.style.transform = "translateZ(" + (-R).toFixed(1) + "px) rotateX(" + ang.toFixed(2) + "deg)";
       faces.forEach(function (f, i) {
         var a = ((ang - i * passo) % 360 + 540) % 360 - 180, c = Math.cos(a * Math.PI / 180);   // 1 = de frente
-        f.style.opacity = c <= 0 ? 0 : (0.12 + 0.88 * Math.pow(c, 2.2)).toFixed(3);
+        var ja = Math.max(0, Math.min(1, ang / passo - i + 1.6)); if (i === 0) ja = 1;   // cada palavra só aparece quando chega a vez dela
+        f.style.opacity = c <= 0 ? 0 : ((0.12 + 0.88 * Math.pow(c, 2.2)) * ja).toFixed(3);
       });
     }
     function quadro() { raf = 0; ang += (alvo - ang) * .12; pintar(); if (Math.abs(alvo - ang) > .02) raf = requestAnimationFrame(quadro); }
     function rolar() {
       var r = el.getBoundingClientRect(), p = (innerHeight - r.top) / (innerHeight + r.height);
-      p = Math.max(0, Math.min(1, p)); alvo = p * 360 * voltas;
+      p = Math.max(0, Math.min(1, (p - .34) / .6)); alvo = p * 360 * voltas;
       if (poucoMov) { ang = Math.round(alvo / passo) * passo; pintar(); } else if (!raf) raf = requestAnimationFrame(quadro);
     }
     arrumar(); addEventListener("resize", arrumar); addEventListener("scroll", rolar, { passive: true }); rolar();
